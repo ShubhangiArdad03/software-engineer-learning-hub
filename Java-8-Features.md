@@ -52,7 +52,7 @@ Java had several limitations especially when working with collections, writing r
 
 9. Simplified method calls1
 
-### 3) What are new Java 8 Features?
+### 3) What are the new Java 8 Features?
 
 | Features |
 | --- |
